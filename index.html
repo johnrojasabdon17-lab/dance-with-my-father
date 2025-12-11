@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GrooveMotion — Dance Interactive Site</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; background: #0f0f0f; color: #fff; }
+
+  header {
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  header h1 { font-size: 28px; letter-spacing: 1px; }
+
+  nav a {
+    color: #ccc;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  nav a:hover { color: #ff277f; }
+
+  .hero {
+    height: 80vh;
+    background: url('https://images.unsplash.com/photo-1520975922071-a45c6f7b2817') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .hero h2 {
+    font-size: 48px;
+    background: rgba(0,0,0,0.6);
+    padding: 20px 40px;
+    border-radius: 10px;
+    animation: fadeIn 2s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  .section { padding: 60px 40px; }
+  .section h2 { font-size: 32px; margin-bottom: 20px; }
+
+  /* Interactive Dance Style Cards */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.4s;
+    cursor: pointer;
+  }
+
+  .card:hover {
+    transform: scale(1.08) rotate(1deg);
+    background: #ff277f;
+  }
+
+  .card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+  }
+
+  /* Interactive Gallery */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: 0.3s ease;
+  }
+
+  .gallery img:hover {
+    transform: scale(1.1);
+    filter: brightness(1.3);
+  }
+
+  /* Footer */
+  footer {
+    padding: 30px;
+    text-align: center;
+    color: #aaa;
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>GrooveMotion</h1>
+  <nav>
+    <a href="#styles">Styles</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Feel the Rhythm. Live the Dance.</h2>
+</section>
+
+<section class="section" id="styles">
+  <h2>Popular Dance Styles</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" />
+      <h3>Hip-Hop</h3>
+      <p>Freestyle, energy, and powerful moves.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" />
+      <h3>Contemporary</h3>
+      <p>Expressive storytelling through motion.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91" />
+      <h3>Ballet</h3>
+      <p>Graceful, controlled, and iconic form.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552" />
+      <h3>Street Dance</h3>
+      <p>Urban culture shaped into movement.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <h2>Dance Gallery</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc" />
+    <img src="https://images.unsplash.com/photo-1540221652346-e5dd6b50f3e2" />
+    <img src="https://images.unsplash.com/photo-1530982011887-3cc11cc85693" />
+    <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d" />
+    <img src="https://images.unsplash.com/photo-1520975918318-3f4c2c9a7d56" />
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h2>About GrooveMotion</h2>
+  <p style="max-width:700px; line-height:1.7;">
+    GrooveMotion is a one-page interactive dance website made with pure HTML and CSS.
+    It highlights dance styles, showcases stunning photos, and uses visual effects to
+    create an engaging experience — all without JavaScript.
+  </p>
+</section>
+
+<footer>
+  © 2025 GrooveMotion — Built with HTML & CSS Only
+</footer>
+
+</body>
+</html>
